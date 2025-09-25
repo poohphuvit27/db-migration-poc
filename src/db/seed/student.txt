@@ -1,0 +1,5 @@
+name	age	note	teacher_id
+John Smith	20	Enrolled in science stream	1
+Sophia Ava	21	Math major	1
+Liam Chen	22	Transferred from another school	1
+Emma Tan	19	Interested in robotics	1

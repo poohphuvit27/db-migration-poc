@@ -1,0 +1,9 @@
+dotenv
+alembic
+SQLAlchemy
+psycopg2-binary
+polars
+fastapi
+uvicorn
+pyarrow
+python-multipart
